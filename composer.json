@@ -1,0 +1,11 @@
+{
+    "name": "local/disparador-html",
+    "description": "Disparador local de e-mails HTML via SMTP (PHP puro, PHPMailer opcional).",
+    "type": "project",
+    "require": {
+        "php": ">=8.1"
+    },
+    "suggest": {
+        "phpmailer/phpmailer": "Usado automaticamente se instalado: composer require phpmailer/phpmailer"
+    }
+}

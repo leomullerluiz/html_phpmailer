@@ -1,0 +1,2 @@
+# Bloqueia acesso HTTP à configuração salva (Apache/XAMPP/Laragon)
+Require all denied
